@@ -1,0 +1,1 @@
+lowk realized I don't need to do server app stuff for the project I need, so this will be on hold until I eventually want to learn how to do backend server responses
